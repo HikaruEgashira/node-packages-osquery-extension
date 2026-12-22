@@ -17,7 +17,7 @@ Thank you for considering contributing to this project! This document provides g
 
 ### Prerequisites
 
-- Go 1.21 or higher
+- Go at or above the version specified by the `go` directive in [go.mod](go.mod)
 - osquery installed on your system
 
 ### Build and Test
