@@ -40,5 +40,3 @@ CI (`.github/workflows/ci.yml`) runs on every push to `main` and on every pull
 request. It verifies dependencies, checks that `go.mod`/`go.sum` are tidy,
 vets, builds, and runs the test suite with the race detector. Keep `go.mod`
 and `go.sum` tidy (`go mod tidy`) so the check stays green.
-
-Do not weaken tests or disable checks to make CI pass.
